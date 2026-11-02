@@ -8,7 +8,7 @@ godebug default=go1.27
 
 require (
 	k8s.io/apimachinery v0.0.0-20261102164403-9b85b23ad678
-	k8s.io/component-base v0.0.0-20261102170743-0dbefe7fa314
+	k8s.io/component-base v0.0.0-20261103211149-06422decc836
 )
 
 require (
