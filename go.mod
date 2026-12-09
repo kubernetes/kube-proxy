@@ -7,8 +7,8 @@ go 1.26.0
 godebug default=go1.26
 
 require (
-	k8s.io/apimachinery v0.0.0-20261204173747-549d6ec17c8a
-	k8s.io/component-base v0.0.0-20261204184545-a8fc20a32f18
+	k8s.io/apimachinery v0.36.8
+	k8s.io/component-base v0.36.8
 )
 
 require (
